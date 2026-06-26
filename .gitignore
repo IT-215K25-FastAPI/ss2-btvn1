@@ -1,0 +1,3 @@
+*_venv/
+pyrightconfig.json
+__pycache__/
