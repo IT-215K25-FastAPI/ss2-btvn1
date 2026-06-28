@@ -1,14 +1,14 @@
 # (1) Phân tích lỗi
 # Trace luồng xử lý khi gọi /getStudents
-# B1: Tạo instance app
+# B1: Chạy chương trình và Tạo instance app
 # B2: Tạo mảng students
-# B3: Dùng decoration để chọn tới phương thức get của app
-# B4: Định nghĩa hàm get_students
-# B5: Chạy code
+# B3: Dùng decoration để chọn tới phương thức get của app và định nghĩa hàm
+# B4: Server khởi động và chờ request
+# B5: Gọi hàm, lấy return, chuyển sang Json và trả về cho Frontend render
 
 # Giải thích vì sao FastAPI không nên trả về string trong API JSON
-# FastAPI khuyến khích sử dụng kiểu JSON thay vì string là do cấu trúc key-value của JSON rất dễ mở rộng ví dụ trong một API cần bổ sung thông tin gì chỉ cần thêm trường mới mà không cần thay đổi cấu trúc. Ngoài ra việc chứa được nhiều kiểu dữ liệu giúp cho chương trình xử lý linh hoạt với các dữ liệu khác nhau, thay vì chỉ một dòng dữ liệu không rõ thuộc tính.
-
+# FastAPI khuyến khích trả về JSON thay vì string là vì: JSON có cấu trúc key-value đầu tiên là key đó giống như một cái nhãn giới thiệu value này là gì và có thể được dùng cho việc gì điều này tạo ra nhiều thuận lợi trong việc truy xuất dữ liệu tiếp theo thì khi trả về Json sẽ thuận tiện cho việc thêm giá trị mới vào kết quả giúp mở rộng dễ dàng hơn, ngoài ra nó còn có thể chứa nhiều kiểu dữ liệu linh hoạt hơn trong việc thao tác.
+#
 # Chỉ ra lỗi trong thiết kế REST endpoint (naming convention)
 # Trong thiết kế REST endpoint lỗi naming convention xảy ra khi tên không đạt tiêu chuẩn khi nó đưa tên hành động vào đầu khác với tiêu chuẩn yêu cầu tên phải là một danh từ số nhiều
 
